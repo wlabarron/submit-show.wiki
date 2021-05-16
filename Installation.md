@@ -8,7 +8,7 @@ It's recommended to read through all of the instructions before you start to mak
 3. Create a database and associated user. Remember to restrict the user to only the database you want to use for the Submit Shows tool. [Build the necessary tables](#building-tables).
 4. Copy `processing/config.php.template` to `processing/config.php` and edit the configuration to your liking. You will need to make some changes here if you want the system to be functional.
 5. If you're using `shows.json` as the URL of show data in `config.php`, copy `shows.json.example` to `shows.json` and edit it to your liking.
-6. Set up a cron job to run the file `processing/cron.php` on a regular interval. This cron job is what moves file to your uploads folder or offsite storage provider, deletes old shows, and publishes shows to Mixcloud. This may look like `* * * * * php /var/www/processing/cron.php`.
+6. Set up a cron job to run the file `processing/cron.php` on a regular interval. This cron job is what moves file to your uploads folder or offsite storage provider, deletes old shows, and publishes shows to Mixcloud. This may look like `* * * * * php -f /var/www/processing/cron.php`.
 7. Configure your web server to serve the directory you've installed the project in. If you want to be thorough, you can forbid public access to `/processing/*`, `/vendor/*`, `/composer*`, `/.git/*`, `/.gitignore`, and `*.md`. The index page is `index.php`.
 
 ## Building tables
