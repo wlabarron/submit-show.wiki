@@ -1,5 +1,3 @@
-⚠️ **Work in progress** and refers to the unreleased v1.
-
 It's recommended to read through all of the instructions before you start to make sure your server is capable of handling all the bits which need to run. In future, this might become more automated and less error prone.
 
 1. Get the latest release from GitHub: `git clone https://github.com/wlabarron/submit-show.git --branch main --depth=1`.
