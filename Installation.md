@@ -2,7 +2,7 @@
 
 It's recommended to read through all of the instructions before you start to make sure your server is capable of handling all the bits which need to run. In future, this might become more automated and less error prone.
 
-1. Get the latest release from GitHub: `git clone https://github.com/wlabarron/submit-show.git --branch release --depth=1`.
+1. Get the latest release from GitHub: `git clone https://github.com/wlabarron/submit-show.git --branch main --depth=1`.
 2. Make sure [ffmpeg](https://www.ffmpeg.org) is installed on your server. On Linux, you can install it with `apt install ffmpeg`.
 3. Install the rest of the dependencies: `composer install --no-dev`
 3. Create a database and associated user. Remember to restrict the user to only the database you want to use for the Submit Shows tool. [Build the necessary tables](#building-tables).
