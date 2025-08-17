@@ -1,7 +1,7 @@
 It's recommended to read through all of the instructions before you start to make sure your server is capable of handling all the bits which need to run. In future, this might become more automated and less error prone.
 
 1. Get the latest release from GitHub: `git clone https://github.com/wlabarron/submit-show.git --branch main --depth=1`.
-2. Make sure [ffmpeg](https://www.ffmpeg.org) is installed on your server. On Linux, you can install it with `apt install ffmpeg`.
+2. Make sure [ffmpeg](https://www.ffmpeg.org) and [MediaInfo](https://mediaarea.net/en/MediaInfo) is installed on your server. On Linux, you can install them with `apt install ffmpeg mediainfo`.
 3. Install the rest of the dependencies: `composer install --no-dev`
 3. Create a database and associated user. Remember to restrict the user to only the database you want to use for the Submit Shows tool. [Build the necessary tables](#building-tables).
 4. Copy `processing/config.php.template` to `processing/config.php` and edit the configuration to your liking. You will need to make some changes here if you want the system to be functional.
